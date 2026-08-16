@@ -60,4 +60,4 @@ components/
 
 ## Author
 
-Created by Mim.
+Created by Fatema Akter Mim.
